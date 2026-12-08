@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VCT Remote Runtime Lab</title>
+  <meta name="description" content="わんコメ向けVCTテンプレートのリモート配信を試す開発・技術検証ページです。">
+  <style>
+    :root {
+      color-scheme: dark;
+      font: 16px / 1.75 system-ui, sans-serif;
+      color: #e8f1f0;
+      background: #102522;
+    }
+
+    body {
+      margin: 0;
+    }
+
+    main {
+      max-width: 43rem;
+      margin: 0 auto;
+      padding: clamp(2rem, 9vw, 6rem) 1.5rem;
+    }
+
+    h1 {
+      margin: 0 0 1rem;
+      font-size: clamp(2rem, 7vw, 3.7rem);
+      line-height: 1.12;
+      letter-spacing: -0.03em;
+    }
+
+    h2 {
+      margin: 2.5rem 0 0.5rem;
+      font-size: 1.25rem;
+    }
+
+    p {
+      margin: 0 0 1rem;
+    }
+
+    a {
+      color: #9ce9d5;
+      text-underline-offset: 0.2em;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>VCT Remote Runtime Lab</h1>
+    <p>わんコメ向けのVCTテンプレートが、OBS上で外部配信ファイルを読み込み、使う版を固定・切り替えできるかを試す技術検証ページです。</p>
+
+    <h2>開発・検証用の配信について</h2>
+    <p>ここで配信するファイルは技術検証用です。検証中はURLや構成を変更する場合があります。正式運用を開始する際は、テンプレートごとに専用のリポジトリと配信URLを用意します。</p>
+    <p>このサイトはマニフェストと表示用ファイルを配信します。検証テンプレートのコメント受信と描画は、利用者の環境で行われます。</p>
+
+    <h2>検証ファイル</h2>
+    <p><a href="./manifest.json">配信マニフェスト</a></p>
+  </main>
+</body>
+</html>

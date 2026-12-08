@@ -1,0 +1,10 @@
+.comment {
+  padding: 5px 12px;
+  border-inline-start: 6px solid #f0c394;
+  border-radius: 5px 12px 12px 5px;
+  background: #422e24ee;
+}
+
+.comment strong {
+  color: #ffe2b9;
+}
