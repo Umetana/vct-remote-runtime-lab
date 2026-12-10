@@ -1,0 +1,17 @@
+.comment {
+  padding: 5px 12px;
+  border-inline-start: 6px solid #c9a8f0;
+  border-radius: 5px 12px 12px 5px;
+  background: #332544ee;
+}
+
+.comment strong {
+  color: #ead6ff;
+}
+
+.comment__sample-image {
+  width: 1.2em;
+  height: 1.2em;
+  margin-inline-end: 0.4em;
+  vertical-align: -0.2em;
+}
