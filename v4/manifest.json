@@ -1,0 +1,12 @@
+{
+  "latest": "4.0.0",
+  "versions": [
+    "4.0.0"
+  ],
+  "sources": {
+    "4.0.0": [
+      "https://cdn.jsdelivr.net/gh/Umetana/vct-remote-runtime-lab@4eaae8e728ef8bac62809afa881fac9835baae98/v4/versions/4.0.0/runtime.js",
+      "https://umetana.github.io/vct-remote-runtime-lab/v4/versions/4.0.0/runtime.js"
+    ]
+  }
+}
